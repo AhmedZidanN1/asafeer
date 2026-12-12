@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "طقم هودي وبنطلون أطفال بطبعة كرتونية",
-   "cat": "kids",
-   "sub": "ملابس أطفال",
-   "price_egp": 695,
-   "price_usd": 12.81,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/kids-hoodie-tracksuit-cartoon-print.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "طقم هودي وبنطلون أطفال بطبعة كرتونية — ضمن ملابس أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
-   "mode": "hybrid",
-   "alt": "طقم هودي وبنطلون أطفال بطبعة كرتونية — ملابس أطفال من متجر asafeer",
-   "slug": "kids-hoodie-tracksuit-cartoon-print"
-  },
-  {
    "name": "هودي أطفال بسحاب وطبعة عنكبوت",
    "cat": "kids",
    "sub": "ملابس أطفال",
