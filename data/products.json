@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "هودي أطفال بسحاب وطبعة عنكبوت",
-   "cat": "kids",
-   "sub": "ملابس أطفال",
-   "price_egp": 940,
-   "price_usd": 17.33,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/kids-zip-hoodie-spider-print.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "هودي أطفال بسحاب وطبعة عنكبوت. بنختار القطع ونعرضها بصور حقيقية، وبنأكد السعر والمقاس والتوفر معاك قبل الشحن.",
-   "mode": "hybrid",
-   "alt": "هودي أطفال بسحاب وطبعة عنكبوت — ملابس أطفال من متجر asafeer",
-   "slug": "kids-zip-hoodie-spider-print"
-  },
-  {
    "name": "طقم بناتي هودي بفيونكات وجينز",
    "cat": "kids",
    "sub": "ملابس أطفال",
@@ -37,25 +18,6 @@
    "mode": "hybrid",
    "alt": "طقم بناتي هودي بفيونكات وجينز — ملابس أطفال من متجر asafeer",
    "slug": "girls-hoodie-jeans-bow-set"
-  },
-  {
-   "name": "طقم هودي وبنطلون أطفال قطعتين",
-   "cat": "kids",
-   "sub": "ملابس أطفال",
-   "price_egp": 1170,
-   "price_usd": 21.56,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/kids-hoodie-trousers-two-piece.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "طقم هودي وبنطلون أطفال قطعتين. بنختار القطع ونعرضها بصور حقيقية، وبنأكد السعر والمقاس والتوفر معاك قبل الشحن.",
-   "mode": "hybrid",
-   "alt": "طقم هودي وبنطلون أطفال قطعتين — ملابس أطفال من متجر asafeer",
-   "slug": "kids-hoodie-trousers-two-piece"
   },
   {
    "name": "طقم أطفال قطعتين مضلع برقبة دائرية",
@@ -267,26 +229,6 @@
    "alt": "رومبير رضّع دانتيل بطبعة زهور من 0 إلى 2 سنة — ملابس ومستلزمات الأطفال من متجر asafeer"
   },
   {
-   "name": "زي أميرة للأطفال قطعتين",
-   "cat": "kids",
-   "sub": "لبس أطفال",
-   "price_egp": 685,
-   "price_usd": 12.63,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 5,
-   "evals": 34,
-   "sold": "507 مباعة",
-   "img": "assets/img/kids-princess-costume-two-piece.webp",
-   "img_s": "assets/img/1005008518454366-s.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "زي أميرة للأطفال قطعتين — ضمن لبس أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
-   "mode": "wa",
-   "alt": "زي أميرة للأطفال قطعتين — فساتين وملابس نسائية من متجر layali",
-   "slug": "kids-princess-costume-two-piece"
-  },
-  {
    "name": "طقم سويت شيرت وبنطلون أطفال",
    "cat": "kids",
    "sub": "ملابس أطفال",
@@ -304,25 +246,6 @@
    "mode": "hybrid",
    "slug": "kids-sweatshirt-pants-set-green",
    "alt": "طقم سويت شيرت وبنطلون أطفال — ملابس أطفال من متجر asafeer"
-  },
-  {
-   "name": "هودي أطفال قطن",
-   "cat": "kids",
-   "sub": "ملابس أطفال",
-   "price_egp": 210,
-   "price_usd": 3.9,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/kids-cotton-hoodie-black.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "هودي أطفال قطن. بنختار القطع ونعرضها بصور حقيقية، وبنأكد السعر والتوفر معاك قبل الشحن.",
-   "mode": "hybrid",
-   "slug": "kids-cotton-hoodie-black",
-   "alt": "هودي أطفال قطن — ملابس أطفال من متجر asafeer"
   },
   {
    "name": "طقم رياضي أطفال بسحاب",
