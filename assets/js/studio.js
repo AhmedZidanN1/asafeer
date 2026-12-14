@@ -10,7 +10,7 @@
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var C = window.STORE || {};
   var SLUG = C.slug || '';
-  var DECON_SLUG = "kids-knitted-cardigan-trousers-set";
+  var DECON_SLUG = "expandable-backpack-173-usb";
   var DATA = null;
 
   var PALETTES = {
