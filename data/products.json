@@ -626,6 +626,58 @@
    "mode": "hybrid",
    "slug": "kids-water-bottle",
    "alt": "زجاجة مياه للأطفال — مستلزمات أطفال من متجر asafeer"
+  },
+  {
+   "name": "كيس نوم بيبي قطن",
+   "cat": "kids",
+   "sub": "مستلزمات أطفال",
+   "price_egp": 1842,
+   "price_usd": 33.95,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/baby-sleep-sack-floral.webp",
+   "sizes": [
+    "0-6 شهور",
+    "6-12 شهر",
+    "12-24 شهر"
+   ],
+   "colors": [
+    "بيج بزهرة"
+   ],
+   "desc": "كيس نوم بيبي من الشاش القطني بسحاب ٣ اتجاهات، دافي وبيسمح بالتهوية ومن غير مخدة.",
+   "mode": "hybrid",
+   "slug": "baby-sleep-sack-floral",
+   "alt": "كيس نوم بيبي قطن — مستلزمات أطفال من متجر asafeer"
+  },
+  {
+   "name": "سنيكرز أطفال شبك",
+   "cat": "kids",
+   "sub": "لبس أطفال",
+   "price_egp": 2386,
+   "price_usd": 43.98,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/kids-mesh-sneakers.webp",
+   "sizes": [
+    "22",
+    "24",
+    "26",
+    "28",
+    "30"
+   ],
+   "colors": [
+    "فضي"
+   ],
+   "desc": "سنيكرز أطفال بشبك خفيف ونعل مطاطي مرن، مريح للّعب والجري اليومي.",
+   "mode": "hybrid",
+   "slug": "kids-mesh-sneakers",
+   "alt": "سنيكرز أطفال شبك — لبس أطفال من متجر asafeer"
   }
  ],
  "hero": [
