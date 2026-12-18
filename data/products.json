@@ -175,7 +175,7 @@
    "name": "طقم سويت شيرت وبنطلون أطفال",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 180,
+   "price_egp": 770,
    "price_usd": 3.34,
    "was_egp": 0,
    "discount": 0,
@@ -188,13 +188,17 @@
    "desc": "طقم سويت شيرت وبنطلون أطفال. بنختار المنتج ونعرضه بصور حقيقية، وبنأكد السعر والتوفر معاك قبل الشحن.",
    "mode": "hybrid",
    "slug": "kids-sweatshirt-pants-set-green",
-   "alt": "طقم سويت شيرت وبنطلون أطفال — ملابس أطفال من متجر asafeer"
+   "alt": "طقم سويت شيرت وبنطلون أطفال — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812315641725",
+   "supplier_cost_egp": 515
   },
   {
    "name": "رومبر أطفال بأكمام طويلة وتطريز",
    "cat": "kids",
    "sub": "لبس أطفال",
-   "price_egp": 735,
+   "price_egp": 320,
    "price_usd": 13.58,
    "was_egp": 0,
    "discount": 0,
@@ -207,13 +211,17 @@
    "desc": "رومبر أطفال بأكمام طويلة وتطريز. بنختار المنتج ونعرضه بصور حقيقية، وبنأكد السعر والتوفر معاك قبل الشحن.",
    "mode": "hybrid",
    "slug": "baby-elephant-romper",
-   "alt": "رومبر أطفال بأكمام طويلة وتطريز — لبس أطفال من متجر asafeer"
+   "alt": "رومبر أطفال بأكمام طويلة وتطريز — لبس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806838182422",
+   "supplier_cost_egp": 170
   },
   {
    "name": "أفرول أطفال كاروهات كريسماس",
    "cat": "kids",
    "sub": "لبس أطفال",
-   "price_egp": 1340,
+   "price_egp": 850,
    "price_usd": 24.66,
    "was_egp": 0,
    "discount": 0,
@@ -226,13 +234,17 @@
    "desc": "أفرول أطفال كاروهات كريسماس. بنختار المنتج ونعرضه بصور حقيقية، وبنأكد السعر والتوفر معاك قبل الشحن.",
    "mode": "hybrid",
    "slug": "baby-christmas-plaid-romper",
-   "alt": "أفرول أطفال كاروهات كريسماس — لبس أطفال من متجر asafeer"
+   "alt": "أفرول أطفال كاروهات كريسماس — لبس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256810386529378",
+   "supplier_cost_egp": 565
   },
   {
    "name": "طقم هودي وبنطلون بناتي",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 290,
+   "price_egp": 1095,
    "price_usd": 5.38,
    "was_egp": 0,
    "discount": 0,
@@ -245,13 +257,17 @@
    "desc": "طقم هودي وبنطلون بناتي. بنختار المنتج ونعرضه بصور حقيقية، وبنأكد السعر والتوفر معاك قبل الشحن.",
    "mode": "hybrid",
    "slug": "girls-hoodie-pants-set-pink",
-   "alt": "طقم هودي وبنطلون بناتي — ملابس أطفال من متجر asafeer"
+   "alt": "طقم هودي وبنطلون بناتي — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256808389368013",
+   "supplier_cost_egp": 730
   },
   {
    "name": "تي شيرت أطفال كم طويل",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 206,
+   "price_egp": 585,
    "price_usd": 3.8,
    "was_egp": 0,
    "discount": 0,
@@ -264,13 +280,17 @@
    "desc": "تي شيرت قطن بأكمام طويلة وطبعة ديناصور، مريح للعب.",
    "mode": "hybrid",
    "slug": "kids-long-sleeve-tee",
-   "alt": "تي شيرت أطفال كم طويل — ملابس أطفال من متجر asafeer"
+   "alt": "تي شيرت أطفال كم طويل — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256805838527974",
+   "supplier_cost_egp": 390
   },
   {
    "name": "بلوفر أطفال أحمر",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 598,
+   "price_egp": 1210,
    "price_usd": 11.02,
    "was_egp": 0,
    "discount": 0,
@@ -283,13 +303,17 @@
    "desc": "بلوفر تريكو دافي بلون أحمر، للشتا والمناسبات.",
    "mode": "hybrid",
    "slug": "kids-red-sweater",
-   "alt": "بلوفر أطفال أحمر — ملابس أطفال من متجر asafeer"
+   "alt": "بلوفر أطفال أحمر — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256809662084894",
+   "supplier_cost_egp": 805
   },
   {
    "name": "بلوفر أطفال بدب",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 1376,
+   "price_egp": 750,
    "price_usd": 25.36,
    "was_egp": 0,
    "discount": 0,
@@ -302,13 +326,17 @@
    "desc": "بلوفر تريكو أصفر برسمة دب، دافي وخفيف على الطفل.",
    "mode": "hybrid",
    "slug": "kids-bear-sweater",
-   "alt": "بلوفر أطفال بدب — ملابس أطفال من متجر asafeer"
+   "alt": "بلوفر أطفال بدب — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256808894304401",
+   "supplier_cost_egp": 500
   },
   {
    "name": "شنطة مدرسة بطبعة كواكب",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 2080,
+   "price_egp": 1310,
    "price_usd": 38.34,
    "was_egp": 0,
    "discount": 0,
@@ -321,13 +349,17 @@
    "desc": "شنطة ظهر بحجم مناسب للمدرسة، جيوب كتير وحمالات مبطنة.",
    "mode": "hybrid",
    "slug": "kids-space-backpack",
-   "alt": "شنطة مدرسة بطبعة كواكب — ملابس أطفال من متجر asafeer"
+   "alt": "شنطة مدرسة بطبعة كواكب — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "2255801121022704",
+   "supplier_cost_egp": 875
   },
   {
    "name": "شنطة مدرسة ديناصور",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 1976,
+   "price_egp": 1635,
    "price_usd": 36.42,
    "was_egp": 0,
    "discount": 0,
@@ -340,13 +372,17 @@
    "desc": "شنطة ظهر برسمة ديناصور، خفيفة وبتشيل الكتب والأدوات.",
    "mode": "hybrid",
    "slug": "kids-dinosaur-backpack",
-   "alt": "شنطة مدرسة ديناصور — ملابس أطفال من متجر asafeer"
+   "alt": "شنطة مدرسة ديناصور — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "2255800944422450",
+   "supplier_cost_egp": 1090
   },
   {
    "name": "شنطة مدرسة بناتي",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 2340,
+   "price_egp": 1935,
    "price_usd": 43.13,
    "was_egp": 0,
    "discount": 0,
@@ -359,13 +395,17 @@
    "desc": "شنطة مدرسة بتصميم بناتي وجيوب متعددة، بحمالات مريحة.",
    "mode": "hybrid",
    "slug": "girls-school-backpack",
-   "alt": "شنطة مدرسة بناتي — ملابس أطفال من متجر asafeer"
+   "alt": "شنطة مدرسة بناتي — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807896212892",
+   "supplier_cost_egp": 1290
   },
   {
    "name": "هودي أطفال بسحاب",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 1438,
+   "price_egp": 1070,
    "price_usd": 26.5,
    "was_egp": 0,
    "discount": 0,
@@ -378,13 +418,17 @@
    "desc": "هودي أطفال بسحاب وجيب أمامي، دافي وخفيف.",
    "mode": "hybrid",
    "slug": "kids-zip-hoodie-pink",
-   "alt": "هودي أطفال بسحاب — ملابس أطفال من متجر asafeer"
+   "alt": "هودي أطفال بسحاب — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005008210003281",
+   "supplier_cost_egp": 715
   },
   {
    "name": "مريلة أطفال قطن",
    "cat": "kids",
    "sub": "ملابس أطفال",
-   "price_egp": 336,
+   "price_egp": 315,
    "price_usd": 6.19,
    "was_egp": 0,
    "discount": 0,
@@ -397,13 +441,17 @@
    "desc": "مريلة قطن ناعمة بطبعة دب، بتمنع البلل عن الهدوم.",
    "mode": "hybrid",
    "slug": "baby-cotton-bib",
-   "alt": "مريلة أطفال قطن — ملابس أطفال من متجر asafeer"
+   "alt": "مريلة أطفال قطن — ملابس أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012172817405",
+   "supplier_cost_egp": 165
   },
   {
    "name": "مغذي طيور أوتوماتيك",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 670,
+   "price_egp": 495,
    "price_usd": 12.35,
    "was_egp": 0,
    "discount": 0,
@@ -416,13 +464,17 @@
    "desc": "مغذي طيور بحاوية طعام وماء، يثبت على القفص",
    "mode": "hybrid",
    "slug": "bird-feeder-automatic",
-   "alt": "مغذي طيور أوتوماتيك — مستلزمات حيوانات من متجر asafeer"
+   "alt": "مغذي طيور أوتوماتيك — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013761216637",
+   "supplier_cost_egp": 330
   },
   {
    "name": "مغذي طيور معلق",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 418,
+   "price_egp": 425,
    "price_usd": 7.7,
    "was_egp": 0,
    "discount": 0,
@@ -435,13 +487,17 @@
    "desc": "مغذي طيور معلق بخطاف، بلاستيك شفاف سهل التنظيف",
    "mode": "hybrid",
    "slug": "bird-feeder-hanging",
-   "alt": "مغذي طيور معلق — مستلزمات حيوانات من متجر asafeer"
+   "alt": "مغذي طيور معلق — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005010290596174",
+   "supplier_cost_egp": 275
   },
   {
    "name": "حزام كلب مريح",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 702,
+   "price_egp": 525,
    "price_usd": 12.94,
    "was_egp": 0,
    "discount": 0,
@@ -454,13 +510,17 @@
    "desc": "حزام كلب قابل للتعديل بنسيج مبطّن، مقاسات متعددة",
    "mode": "hybrid",
    "slug": "dog-harness-adjustable",
-   "alt": "حزام كلب مريح — مستلزمات حيوانات من متجر asafeer"
+   "alt": "حزام كلب مريح — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005007987697512",
+   "supplier_cost_egp": 350
   },
   {
    "name": "نبات حوض سمك صناعي",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 830,
+   "price_egp": 675,
    "price_usd": 15.3,
    "was_egp": 0,
    "discount": 0,
@@ -473,13 +533,17 @@
    "desc": "نبات صناعي لحوض السمك بقاعدة حصى، لا يحتاج رعاية",
    "mode": "hybrid",
    "slug": "aquarium-plant-artificial",
-   "alt": "نبات حوض سمك صناعي — مستلزمات حيوانات من متجر asafeer"
+   "alt": "نبات حوض سمك صناعي — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013775300970",
+   "supplier_cost_egp": 450
   },
   {
    "name": "حفاضات تدريب للحيوانات ١٠٠",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 770,
+   "price_egp": 340,
    "price_usd": 14.19,
    "was_egp": 0,
    "discount": 0,
@@ -492,13 +556,17 @@
    "desc": "١٠٠ حفاضة تدريب مقاس ٣٣×٤٥ سم، تمتص بسرعة",
    "mode": "hybrid",
    "slug": "pet-training-pads-100",
-   "alt": "حفاضات تدريب للحيوانات ١٠٠ — مستلزمات حيوانات من متجر asafeer"
+   "alt": "حفاضات تدريب للحيوانات ١٠٠ — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012867626429",
+   "supplier_cost_egp": 190
   },
   {
    "name": "حصيرة تبريد للكلاب",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 894,
+   "price_egp": 670,
    "price_usd": 16.48,
    "was_egp": 0,
    "discount": 0,
@@ -511,13 +579,17 @@
    "desc": "حصيرة تبريد صيفية للكلاب، تبرد بدون كهرباء",
    "mode": "hybrid",
    "slug": "pet-cooling-mat-dog",
-   "alt": "حصيرة تبريد للكلاب — مستلزمات حيوانات من متجر asafeer"
+   "alt": "حصيرة تبريد للكلاب — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012061290444",
+   "supplier_cost_egp": 445
   },
   {
    "name": "أرجوحة طيور جوز هند",
    "cat": "pets",
    "sub": "مستلزمات حيوانات",
-   "price_egp": 2508,
+   "price_egp": 1870,
    "price_usd": 46.22,
    "was_egp": 0,
    "discount": 0,
@@ -530,13 +602,17 @@
    "desc": "عش أرجوحة لقفص الطيور من قشرة جوز الهند الطبيعية",
    "mode": "hybrid",
    "slug": "bird-coconut-swing",
-   "alt": "أرجوحة طيور جوز هند — مستلزمات حيوانات من متجر asafeer"
+   "alt": "أرجوحة طيور جوز هند — مستلزمات حيوانات من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013777324889",
+   "supplier_cost_egp": 1245
   },
   {
    "name": "زجاجة مياه للأطفال",
    "cat": "kids",
    "sub": "مستلزمات أطفال",
-   "price_egp": 1458,
+   "price_egp": 1800,
    "price_usd": 26.87,
    "was_egp": 0,
    "discount": 0,
@@ -549,7 +625,11 @@
    "desc": "زجاجة مياه ستانلس ستيل ٤٨٠ مل بشفاطة وغطاء محكم",
    "mode": "hybrid",
    "slug": "kids-water-bottle",
-   "alt": "زجاجة مياه للأطفال — مستلزمات أطفال من متجر asafeer"
+   "alt": "زجاجة مياه للأطفال — مستلزمات أطفال من متجر asafeer",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813129695735",
+   "supplier_cost_egp": 1200
   },
   {
    "name": "سنيكرز أطفال شبك",
@@ -578,14 +658,5 @@
    "slug": "kids-mesh-sneakers",
    "alt": "سنيكرز أطفال شبك — لبس أطفال من متجر asafeer"
   }
- ],
- "hero": [
-  "kids-hoodie-tracksuit-cartoon-print",
-  "kids-two-piece-tracksuit-dinosaur",
-  "kids-zip-hoodie-spider-print"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
